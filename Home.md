@@ -31,9 +31,7 @@ L'architettura proposta prevede l'utilizzo dei seguenti componenti e servizi GCP
 Per calcolare i costi teorici di infrastruttura, verranno considerati i seguenti fattori:
 
 1. Numero di macchine di deumidificazione: __X__ unità.
-2. Frequenza di invio dei
-
- dati dalle schede dei dispositivi: __Y__ volte al minuto.
+2. Frequenza di invio dei dati dalle schede dei dispositivi: __Y__ volte al minuto.
 3. Dimensione media dei dati inviati da ogni dispositivo: __Z__ KB.
 
 Attraverso l'utilizzo di un calcolatore dei costi di GCP, saranno stimati i costi associati all'utilizzo dei servizi necessari per l'infrastruttura proposta. Saranno considerate le tariffe applicate per l'elaborazione dei dati, il trasferimento dei dati, l'archiviazione e altri servizi utilizzati. Sarà importante tenere in considerazione le opzioni di tariffe e sconti disponibili per ottimizzare i costi.
