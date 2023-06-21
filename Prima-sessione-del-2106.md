@@ -28,7 +28,7 @@ Collegando un'istanza di Compute Engine all'applicazione App Engine. È possibil
 
 10. L'abbonamento specifica l'App Engine che riceverà i messaggi MQTT dal Python.
 
-11. Nell'applicazione App Engine: creazione API o endpoint che riceva i messaggi MQTT provenienti da Cloud Pub/Sub.
+11. Nell'applicazione App Engine: creazione API o endpoint che riceva i messaggi MQTT provenienti da Cloud Pub/Sub. (Flask o Express)
 
 12. Decodifica i dati binari, numerici o di stringa nel formato corretto e utilizzarli nell'applicazione.
 
