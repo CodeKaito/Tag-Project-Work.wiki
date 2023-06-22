@@ -1,3 +1,4 @@
+# Prima SPRINT del 2106
 Controllare su MQTT il peso effettivo dei dati.
 
 Effettuare Ipotesi, quanti messaggi per macchina.
